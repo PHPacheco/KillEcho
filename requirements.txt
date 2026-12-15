@@ -1,0 +1,5 @@
+keyboard==0.13.5
+opencv-python==5.0.0.93
+Pillow==12.3.0
+PyAutoGUI==0.9.54
+pyperclip==1.11.0
